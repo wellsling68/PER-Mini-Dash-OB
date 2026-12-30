@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=BRAKE_BUFF Pin=U4-3
+Removed Pin From Net: NetName=REF_1V5 Pin=U4-4
+Added Pin To Net: NetName=REF_1V5 Pin=U4-3
+Added Pin To Net: NetName=BRAKE_BUFF Pin=U4-4

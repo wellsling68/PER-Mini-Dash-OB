@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=NetR28_2 Pin=U1-33
+Added Pin To Net: NetName=NetR28_2 Pin=U1-32
+Change Net Name : Old Net Name=OVER_PRESSURE New Net Name=PRESSURE_HIGH

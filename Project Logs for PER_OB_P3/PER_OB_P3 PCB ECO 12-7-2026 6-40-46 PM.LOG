@@ -1,0 +1,21 @@
+Added Component: Designator=C21(CAPC2013X95X50LL10T25)
+Add component (AddParameter): Name = "Capacitor Type"; Value = "Ceramic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "SM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "True"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=+24V_LVBATT Pin=C21-2
+Added Member To Class: ClassName=Buck Converter Member=Component C21 Capacitor 100 nF +/-10% 50 V 0805
+Added Member To Class: ClassName=Buck Converter Member=Component D1 SS54B
+Added Member To Class: ClassName=Compressor Logic Member=Component R25 0603WAF3301T5E
+Added Member To Class: ClassName=Compressor Logic Member=Component R26 0603WAF3301T5E
+Added Member To Class: ClassName=Compressor Logic Member=Component R27 0603WAF3301T5E
+Added Member To Class: ClassName=Compressor Logic Member=Component U10 TLV9001QDBVRQ1
