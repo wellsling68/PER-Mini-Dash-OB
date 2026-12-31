@@ -31,8 +31,8 @@ PCB stackup: signal / GND / GND / signal + power.
 ## Repository layout
 | File | Contents |
 |---|---|
-| `PER_OB_P3.PrjPcb` | Altium project (open this) |
-| `Top.SchDoc` | Top-level hierarchy |
+| `PER_OB_P3.PrjPcb` | Altium project |
+| `Top.SchDoc` | Top-level Schematic |
 | `pwr_buck`, `pwr_ldo` | Power |
 | `mcu`, `rst`, `debug` | MCU, reset, programming header |
 | `throttle`, `brake`, `pressure` | Sensing and logic |
